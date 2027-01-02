@@ -2,7 +2,7 @@
 Methodology for auto tune of ATU matching from scalar SWR data using 3D impedance estimators
 
 Description<br>
-https://github.com/Rich5252/SDRunoPlugin_TXLink_Extended/blob/ProjectHead/ATU_AutoTune_Docs/ATU_AutoTune_Strategy_3.pdf
+(https://github.com/Rich5252/SDRunoPlugin_TXLink_Extended/blob/ProjectHead/ATU_AutoTune_Docs/ATU_AutoTune_Strategy.pdf)
 
 Goto<br>
 https://github.com/Rich5252/SDRunoPlugin_TXLink_Extended/tree/ProjectHead/ATU_AutoTune_Docs
